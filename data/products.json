@@ -1,0 +1,96 @@
+[
+  {
+    "id": "afternoon",
+    "name": "خيال AFTERNOON",
+    "subtitle": "Eau de Parfum",
+    "price": 950,
+    "type": "perfume",
+    "image": "/assets/afternoon.jpg",
+    "family": "فانيلا • زهري • كريمي",
+    "notes": {
+      "top": [
+        "برغموت",
+        "كشمش أسود",
+        "جوز الهند",
+        "خوخ أبيض"
+      ],
+      "heart": [
+        "ورد بلغاري",
+        "بنفسج",
+        "ياسمين"
+      ],
+      "base": [
+        "فانيلا مدغشقر",
+        "مسك أبيض"
+      ]
+    },
+    "description": "فانيلا كريمية دافئة بلمسة فاكهية وزهرية ناعمة."
+  },
+  {
+    "id": "midnight",
+    "name": "خيال MIDNIGHT",
+    "subtitle": "Eau de Parfum",
+    "price": 950,
+    "type": "perfume",
+    "image": "/assets/midnight.jpg",
+    "family": "عنبر • فانيلا • فاكهي",
+    "notes": {
+      "top": [
+        "برغموت",
+        "كمثرى",
+        "نعناع"
+      ],
+      "heart": [
+        "لافندر داكن"
+      ],
+      "base": [
+        "فانيلا خشبية"
+      ]
+    },
+    "description": "تركيبة حلوة وجريئة تجمع الكمثرى والنعناع واللافندر مع قاعدة فانيلا خشبية."
+  },
+  {
+    "id": "intense",
+    "name": "خيال INTENSE",
+    "subtitle": "Eau de Parfum",
+    "price": 950,
+    "type": "perfume",
+    "image": "/assets/intense.jpg",
+    "family": "فانيلا • بودري • خشبي",
+    "notes": {
+      "top": [
+        "فانيلا مدغشقر"
+      ],
+      "heart": [
+        "بودرة بيضاء",
+        "جوز الهند"
+      ],
+      "base": [
+        "مسك أبيض",
+        "بالو سانتو"
+      ]
+    },
+    "description": "فانيلا عميقة بلمسة بودرية بيضاء ومسكية."
+  },
+  {
+    "id": "pack",
+    "name": "PACK — الثلاثة",
+    "subtitle": "3 × 50 ml",
+    "price": 2250,
+    "type": "pack",
+    "image": "/assets/pack.jpg",
+    "family": "AFTERNOON + MIDNIGHT + INTENSE",
+    "notes": {
+      "top": [
+        "3 عطور"
+      ],
+      "heart": [
+        "3 شخصيات"
+      ],
+      "base": [
+        "سعر خاص"
+      ]
+    },
+    "description": "الثلاثة معًا في علبة وهم الخيال — 3 عطور بسعر خاص 2250 دج."
+  }
+]

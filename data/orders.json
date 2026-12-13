@@ -1,0 +1,52 @@
+[
+  {
+    "id": "WK-MXMBLNC5",
+    "createdAt": "2026-12-13T20:52:48.869Z",
+    "status": "ملغى",
+    "customer": {
+      "name": "anas mokhtar",
+      "phone": "0671688562",
+      "wilaya": "المدية",
+      "delivery": "مكتب Yalidine",
+      "address": "",
+      "note": ""
+    },
+    "items": [
+      {
+        "id": "pack",
+        "name": "PACK — الثلاثة",
+        "price": 2250,
+        "qty": 1
+      }
+    ],
+    "subtotal": 2250,
+    "shipping": 650,
+    "shippingType": "desk",
+    "total": 2900
+  },
+  {
+    "id": "WK-MXMBJ9J3",
+    "createdAt": "2026-12-13T20:50:57.663Z",
+    "status": "ملغى",
+    "customer": {
+      "name": "defh",
+      "phone": "dfh",
+      "wilaya": "سطيف",
+      "delivery": "مكتب Yalidine",
+      "address": "",
+      "note": ""
+    },
+    "items": [
+      {
+        "id": "afternoon",
+        "name": "خيال AFTERNOON",
+        "price": 950,
+        "qty": 1
+      }
+    ],
+    "subtotal": 950,
+    "shipping": 650,
+    "shippingType": "desk",
+    "total": 1600
+  }
+]

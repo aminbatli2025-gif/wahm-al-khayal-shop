@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>وهم الخيال — Perfumes</title>
+<meta name="description" content="وهم الخيال — عطور جزائرية بأسلوب عصري.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="#"><span class="mark">وهم<br>الخيال</span><span><b>وهم الخيال</b><small>PERFUMES</small></span></a>
+  <nav><a href="#shop">العطور</a><a href="#story">عن وهم الخيال</a><a href="#how">كيف تطلب؟</a></nav>
+  <button class="cart-btn" id="openCart" aria-label="السلة"><span>السلة</span><strong id="cartCount">0</strong></button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-copy">
+    <span class="eyebrow">Wahm Al Khayal · الجزائر</span>
+    <h1>عطور تُحكى<br><em>ولا تُنسى.</em></h1>
+    <p>ثلاث شخصيات. ثلاث حالات مزاجية. ثلاث شخصيات مختلفة، بتوقيع وهم الخيال.</p>
+    <div class="hero-actions"><a class="btn dark" href="#shop">اكتشف المجموعة <span>←</span></a><a class="text-link" href="#how">كيف تطلب؟</a></div>
+    <div class="trust"><span>✓ الدفع عند الاستلام</span><span>✓ توصيل داخل الجزائر</span><span>✓ 50 ml</span></div>
+  </div>
+  <div class="hero-art"><div class="orb"></div><div class="hero-card"><img src="/assets/pack.jpg" alt="علبة وهم الخيال"></div><div class="floating">وهم الخيال<br><small>PERFUMES</small></div></div>
+</section>
+
+<section class="ticker"><span>وهم الخيال</span><i>✦</i><span>عطور يومية</span><i>✦</i><span>صناعة محلية</span><i>✦</i><span>توصيل الجزائر</span><i>✦</i></section>
+
+<section class="pricing-strip"><div><b>1 عطر</b><span>950 دج</span></div><div><b>2 عطور</b><span>2000 دج</span></div><div><b>3 عطور — PACK</b><span>2250 دج</span></div></section>
+<section id="shop" class="section">
+  <div class="section-head"><div><span class="eyebrow">THE COLLECTION</span><h2>اختر عطرك</h2></div><p>كل عطر له شخصية مختلفة. اكتشف النوتات قبل أن تختار.</p></div>
+  <div id="products" class="product-grid"></div>
+</section>
+
+<section id="story" class="story">
+  <div><span class="eyebrow">WAHM AL KHAYAL</span><h2>ثلاث روائح.<br><em>مزاج واحد.</em></h2></div>
+  <p>وهم الخيال هو مشروع عطور يركز على تجربة أنيقة وبسيطة بسعر مناسب. نقدم عطورًا بهوية خاصة بنا، بتصميم بسيط وأنيق وسعر مناسب.</p>
+</section>
+
+<section id="how" class="how section">
+  <div class="section-head"><div><span class="eyebrow">ORDER</span><h2>كيف تطلب؟</h2></div></div>
+  <div class="steps"><div><b>01</b><h3>اختر عطرك</h3><p>أضف العطور التي تريدها إلى السلة.</p></div><div><b>02</b><h3>أدخل معلوماتك</h3><p>الاسم، الهاتف، الولاية وطريقة التوصيل.</p></div><div><b>03</b><h3>نؤكد معك</h3><p>نتواصل معك لتأكيد الطلب والتفاصيل.</p></div></div>
+</section>
+</main>
+
+<footer><div class="brand"><span class="mark">وهم<br>الخيال</span><span><b>وهم الخيال</b><small>PERFUMES</small></span></div><span>© 2026 Wahm Al Khayal</span></footer>
+
+<div class="overlay" id="overlay"></div>
+<aside class="drawer" id="cartDrawer"><div class="drawer-head"><h2>السلة</h2><button id="closeCart">×</button></div><div id="cartItems"></div><div class="cart-bottom"><div class="total"><span>المجموع</span><strong id="cartTotal">0 دج</strong></div><button class="btn dark full" id="checkoutBtn">متابعة الطلب</button></div></aside>
+
+<div class="modal" id="checkoutModal"><div class="modal-box"><button class="modal-close" id="closeCheckout">×</button><span class="eyebrow">CHECKOUT</span><h2>أكمل طلبك</h2><form id="orderForm">
+<label>الاسم الكامل<input required name="name" placeholder="مثال: محمد أمين"></label>
+<label>رقم الهاتف<input required name="phone" inputmode="tel" placeholder="05 XX XX XX XX"></label>
+<label>الولاية<input required name="wilaya" placeholder="مثال: سطيف"></label>
+<label>طريقة التوصيل<select name="delivery" id="delivery"><option value="home">إلى المنزل</option><option value="desk">إلى مكتب Yalidine</option></select></label>
+<div id="deskNotice" class="delivery-note">سيتم تحديد مكتب Yalidine المناسب والتواصل معك لتأكيد الطلب.</div>
+<label id="addressField">العنوان<input name="address" placeholder="البلدية، الحي، الشارع..." ></label>
+<label>ملاحظة (اختياري)<textarea name="note" rows="2" placeholder="أي ملاحظة..."></textarea></label>
+<div class="checkout-summary" id="checkoutSummary"></div>
+<button class="btn dark full" type="submit">تأكيد الطلب</button><p class="form-note">سيتم التواصل معك لتأكيد الطلب قبل الشحن.</p>
+</form></div></div>
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+</body></html>
