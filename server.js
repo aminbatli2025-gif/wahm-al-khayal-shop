@@ -15,16 +15,17 @@ app.use(express.urlencoded({ extended: true }));
 app.use(express.static(path.join(__dirname, 'public')));
 
 // Helper: Reads products directly from your products.json
-const readProducts = () => JSON.parse(fs.readFileSync(productsFile, 'utf8'));
+const productsData = require('./data/products.json');
+const readProducts = () => productsData;
 
-// Helper: Reads & saves orders in Netlify Blobs (falls back to local file if running on your PC)
 async function getOrders() {
   try {
     const store = getStore('shop-data');
     const data = await store.get('orders', { type: 'json' });
     if (data) return data;
   } catch (e) {}
-  return JSON.parse(fs.readFileSync(ordersFile, 'utf8'));
+ return require('./data/orders.json');
+
 }
 
 async function saveOrders(orders) {
