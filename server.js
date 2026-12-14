@@ -17,22 +17,30 @@ app.use(express.static(path.join(__dirname, 'public')));
 const productsData = require('./data/products.json');
 const readProducts = () => productsData;
 
+function getBlobStore() {
+  return getStore({
+    name: 'shop-data',
+    siteID: process.env.NETLIFY_SITE_ID,
+    token: process.env.NETLIFY_AUTH_TOKEN
+  });
+}
+
 async function getOrders() {
-  try {
-    const store = getStore('shop-data');
+  if (process.env.NETLIFY_SITE_ID && process.env.NETLIFY_AUTH_TOKEN) {
+    const store = getBlobStore();
     const data = await store.get('orders', { type: 'json' });
-    if (data) return data;
-  } catch (e) {}
+    return data || require('./data/orders.json');
+  }
   return require('./data/orders.json');
 }
 
 async function saveOrders(orders) {
-  try {
-    const store = getStore('shop-data');
+  if (process.env.NETLIFY_SITE_ID && process.env.NETLIFY_AUTH_TOKEN) {
+    const store = getBlobStore();
     await store.setJSON('orders', orders);
-  } catch (e) {
-    fs.writeFileSync(ordersFile, JSON.stringify(orders, null, 2), 'utf8');
+    return;
   }
+  fs.writeFileSync(ordersFile, JSON.stringify(orders, null, 2), 'utf8');
 }
 
 app.get('/api/products', (req, res) => res.json(readProducts()));
